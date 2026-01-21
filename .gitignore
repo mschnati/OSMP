@@ -1,0 +1,22 @@
+# CLion
+.idea/
+
+# vscode
+.vscode/
+.history/
+
+# macOS
+.DS_Store
+# CMake build directory
+build/
+/cmake-build-release/
+/cmake-build-debug/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# log files
+/log/*

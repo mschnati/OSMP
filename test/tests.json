@@ -1,0 +1,73 @@
+[
+  {
+    "TestName": "Send to Neighbor",
+    "ProcAnzahl": 5000,
+    "PfadZurLogDatei": "log_neighbor.log",
+    "LogVerbositaet": 3,
+    "osmp_executable": "osmpExecutable_SendToNeighbor",
+    "parameter": [
+      "param1"
+    ]
+  },
+  {
+    "TestName": "Pass Message in a loop",
+    "ProcAnzahl": 8000,
+    "PfadZurLogDatei": "log_loop.log",
+    "LogVerbositaet": 3,
+    "osmp_executable": "osmpExecutable_MessagePassLoop",
+    "parameter": [
+      "8"
+    ]
+  },
+  {
+    "TestName": "All Processes Send Messages to the same Process",
+    "ProcAnzahl": 2000,
+    "PfadZurLogDatei": "log_allSendToSame.log",
+    "LogVerbositaet": 3,
+    "osmp_executable": "osmpExecutable_AllSendToSame",
+    "parameter": [
+      "5",
+      "3"
+    ]
+  },
+  {
+    "TestName": "Gather Messages from all Processes",
+    "ProcAnzahl": 3000,
+    "PfadZurLogDatei": "log_gather.log",
+    "LogVerbositaet": 3,
+    "osmp_executable": "osmpExecutable_Gatherer",
+    "parameter": [
+      "7"
+    ]
+  },
+  {
+    "TestName": "All Processes Send Messages to all Processes",
+    "ProcAnzahl": 256,
+    "PfadZurLogDatei": "log_allSendToAll.log",
+    "LogVerbositaet": 3,
+    "osmp_executable": "osmpExecutable_AllSendToAll",
+    "parameter": [
+      "1"
+    ]
+  },
+  {
+    "TestName": "Sending every Data Type",
+    "ProcAnzahl": 2,
+    "PfadZurLogDatei": "log_sendAllDataTypes.log",
+    "LogVerbositaet": 3,
+    "osmp_executable": "osmpExecutable_DataTypes",
+    "parameter": [
+      "1"
+    ]
+  },
+  {
+    "TestName": "Everything",
+    "ProcAnzahl": 200,
+    "PfadZurLogDatei": "log_everything.log",
+    "LogVerbositaet": 3,
+    "osmp_executable": "osmpExecutable_Everything",
+    "parameter": [
+      "1"
+    ]
+  }
+]
